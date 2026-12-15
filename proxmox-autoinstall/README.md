@@ -1,6 +1,7 @@
 # Proxmox VE Autoinstall
 
 Scripts para generar una ISO de instalación desatendida de Proxmox VE 9.x utilizando `proxmox-auto-install-assistant` dentro de un contenedor (`podman` o `docker`).
+Documentacion: https://pve.proxmox.com/wiki/Automated_Installation
 
 ## Requisitos
 
