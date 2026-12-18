@@ -1,0 +1,14 @@
+name:   Testing
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hola:
+    runs-on: self-hosted
+    steps:
+      - name: Testing self-hosted runnet
+        run: |
+          echo "Hi $(hostname)!"
+          uname -a
+          free -h
